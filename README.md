@@ -1,4 +1,3 @@
-[github_profile_readme.md](https://github.com/user-attachments/files/35690906/github_profile_readme.md)
 # Hi, I'm Ifeoluwa Obayemi 👋
 
 **Senior Software Engineer & Tech Lead** specializing in **Distributed Backend Systems, Applied AI/RAG Infrastructure, and High-Concurrency Platforms**.
