@@ -8,10 +8,10 @@ I architect fault-tolerant APIs, transactional ledgers, and production AI workfl
 
 | Repository | Stack | Focus & Key Engineering Patterns | 
 | ----- | ----- | ----- | 
-| [**agentic-rag-engine**](https://github.com/ifeoluwa-obayemi/agentic-rag-engine) | `Python` `FastAPI` `pgvector` `Redis` | Multi-agent RAG pipeline featuring a **Planner → Executor → Verifier** self-correction loop, hybrid vector/lexical retrieval, Pydantic v2 structured outputs, Redis caching, and token/cost telemetry. | 
-| [**odds-wallet-ledger**](https://github.com/ifeoluwa-obayemi/odds-wallet-ledger) | `Go` `PostgreSQL` `Redis` `k6` | High-throughput betting wallet ledger and live odds service built with `Idempotency-Key` enforcement, transactional `FOR UPDATE` row locking, integer minor-unit accounting, and `k6` load benchmarks. | 
-| [**clinical-workflow-api**](https://github.com/ifeoluwa-obayemi/clinical-workflow-api) | `C#` `.NET 8` `EF Core` `SQL Server` | Multi-layered healthcare workflow API (Domain, Application, Infrastructure, API) with patient MRN generation, appointment/lab lifecycles, EF Core soft-delete filters, immutable audit trails, and `xUnit` tests. | 
-| [**nestjs-ai-saas-kit**](https://github.com/ifeoluwa-obayemi/nestjs-ai-saas-kit) | `NestJS` `TypeScript` `Prisma` `PostgreSQL` | Multi-tenant AI SaaS backend with JWT authentication, workspace RBAC (`OWNER` / `ADMIN` / `MEMBER`), Server-Sent Events (SSE) AI streaming, token usage tracking, and GitHub Actions CI. | 
+| [**agentic-rag-engine**](https://github.com/Ifeoluwaobayemi/agentic-rag-engine) | `Python` `FastAPI` `pgvector` `Redis` | Multi-agent RAG pipeline featuring a **Planner → Executor → Verifier** self-correction loop, hybrid vector/lexical retrieval, Pydantic v2 structured outputs, Redis caching, and token/cost telemetry. | 
+| [**odds-wallet-ledger**](https://github.com/Ifeoluwaobayemi/odds-wallet-ledger) | `Go` `PostgreSQL` `Redis` `k6` | High-throughput betting wallet ledger and live odds service built with `Idempotency-Key` enforcement, transactional `FOR UPDATE` row locking, integer minor-unit accounting, and `k6` load benchmarks. | 
+| [**clinical-workflow-api**](https://github.com/Ifeoluwaobayemi/clinical-workflow-api) | `C#` `.NET 8` `EF Core` `SQL Server` | Multi-layered healthcare workflow API (Domain, Application, Infrastructure, API) with patient MRN generation, appointment/lab lifecycles, EF Core soft-delete filters, immutable audit trails, and `xUnit` tests. | 
+| [**nestjs-ai-saas-kit**](https://github.com/Ifeoluwaobayemi/nestjs-ai-saas-kit) | `NestJS` `TypeScript` `Prisma` `PostgreSQL` | Multi-tenant AI SaaS backend with JWT authentication, workspace RBAC (`OWNER` / `ADMIN` / `MEMBER`), Server-Sent Events (SSE) AI streaming, token usage tracking, and GitHub Actions CI. | 
 
 ### Core Technical Stack
 
@@ -25,7 +25,7 @@ I architect fault-tolerant APIs, transactional ledgers, and production AI workfl
 
 ### Speaking, Community & Mentorship
 
-* **Technical Speaker:** Presented on backend reliability, AI systems, and engineering documentation at **PyCon Nigeria**, **DevFest**, **Africa Deep Tech**, and **Write the Docs Nigeria**.
+* **Technical Speaker:** Presented on backend reliability, AI systems, and engineering documentation at **PyCon Nigeria**, **DevFest**, **FlutterBytes Conference,** **Africa Deep Tech Conference**, and **Write the Docs Nigeria**.
 
 * **Engineering Mentor:** Mentored **80+ software engineers** across backend architecture, TypeScript/Python engineering practices, and AI-assisted development workflows.
 
